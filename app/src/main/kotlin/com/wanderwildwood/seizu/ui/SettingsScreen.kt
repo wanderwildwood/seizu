@@ -231,7 +231,7 @@ private fun Cell(title: String, value: String, modifier: Modifier, onClick: () -
             .padding(vertical = 4.dp),
         verticalArrangement = Arrangement.Center,
     ) {
-        TextMMD(text = title, style = MaterialTheme.typography.bodyMedium, maxLines = 1)
+        TextMMD(text = title, style = MaterialTheme.typography.bodyMedium, maxLines = 2)
         TextMMD(text = value, style = MaterialTheme.typography.labelSmall, maxLines = 1)
     }
 }
