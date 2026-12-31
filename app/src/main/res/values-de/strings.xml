@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Star Chart</string>
+
+    <!-- ============================================================ -->
+    <!-- Chart screen: the chart, and when and where under it -->
+
+    <!-- Top bar title: the app's name -->
+    <string name="chart_title">Star Chart</string>
+    <!-- Cog button in the top bar, read aloud by a screen reader -->
+    <string name="chart_cd_settings">Einstellungen</string>
+    <!-- Shown once, while the star catalogue loads on first start -->
+    <string name="chart_loading">Katalog wird gelesen…</string>
+    <string name="chart_loading_note">Neuntausend Sterne. Das passiert einmalig.</string>
+
+    <!-- The when and where fields under the chart: a value, then a qualifier after a dot. %1$s is the value, %2$s the qualifier -->
+    <string name="chart_field">%1$s · %2$s</string>
+    <!-- The when field's value before a time has been worked out (the present moment) -->
+    <string name="chart_when_now_label">Jetzt</string>
+    <!-- Qualifier: the chart follows the clock (lower case, after the dot) -->
+    <string name="chart_when_sub_now">jetzt</string>
+    <!-- Qualifier: the chart shows a moment the reader chose (past participle, "set by you"; lower case) -->
+    <string name="chart_when_sub_set">gewählt</string>
+    <!-- Qualifier: the place came from the GPS -->
+    <string name="chart_where_sub_gps">GPS</string>
+    <!-- Qualifier: the place was typed in -->
+    <string name="chart_where_sub_by_hand">von Hand</string>
+    <!-- The when field's value: the date and time the chart is drawn for. A java.text.SimpleDateFormat pattern, not text: d day, MMM short month name, yyyy year, HH:mm 24-hour time. Reorder the fields for your language; the month name is put in by the phone -->
+    <!-- The where field's value. %1$.2f is the latitude and %3$.2f the longitude, both without a sign; %2$s and %4$s are the compass letters below that say which side of the equator and of Greenwich -->
+    <string name="chart_where_value">%1$.2f°%2$s %3$.2f°%4$s</string>
+
+    <!-- Single-letter compass points: around the rim of the chart, and after a latitude (N/S) or longitude (E/W) -->
+    <!-- North -->
+    <string name="compass_north">N</string>
+    <!-- East -->
+    <string name="compass_east">O</string>
+    <!-- South -->
+    <string name="compass_south">S</string>
+    <!-- West -->
+    <string name="compass_west">W</string>
+
+    <!-- The button under the chart that turns it: which compass point is at the top -->
+    <string name="chart_facing_north">Blick nach Norden</string>
+    <string name="chart_facing_east">Blick nach Osten</string>
+    <string name="chart_facing_south">Blick nach Süden</string>
+    <string name="chart_facing_west">Blick nach Westen</string>
+    <!-- The same button when zoomed in. %1$s is one of the four above, %2$.1f the zoom (×2.5 means two and a half times). Keep the two spaces, and the quotes that keep them -->
+    <string name="chart_facing_zoomed">"%1$s  ×%2$.1f"</string>
+    <!-- What a screen reader says for the + beside it -->
+    <string name="chart_cd_zoom_in">Vergrößern</string>
+
+    <!-- Point: the chart follows the way the phone's back points at the sky -->
+    <!-- Button beside the facing button that turns Point on (verb: point the phone) -->
+    <string name="point_point">Richten</string>
+    <!-- The same button while Point is on: back to the whole-sky chart -->
+    <string name="point_whole_sky">Ganzer Himmel</string>
+    <!-- While Point is on, the facing button freezes the view (verb) -->
+    <string name="point_hold">Festhalten</string>
+    <!-- The same button while the view is held: follow the phone again (verb) -->
+    <string name="point_follow">Folgen</string>
+    <!-- Under the chart before the phone has first come to rest -->
+    <string name="point_waiting">Halte das Telefon gegen den Himmel</string>
+    <!-- Under the chart when no named star or planet is near the cross in the middle -->
+    <string name="point_nothing_named">Nichts Benanntes in der Nähe des Kreuzes</string>
+    <!-- The star under the cross and its constellation, e.g. "Vega, in Lyra". %1$s is the star, %2$s the constellation -->
+    <string name="point_star_in">%1$s, in %2$s</string>
+    <!-- Shown when the phone says its compass reading is poor -->
+    <string name="point_compass_unsure">Kompass unsicher — bewege das Telefon in einer Acht</string>
+
+    <!-- Names beside the Sun, the Moon and the planets on the chart, and over their details when tapped -->
+    <string name="body_sun">Sonne</string>
+    <string name="body_moon">Mond</string>
+    <string name="planet_mercury">Merkur</string>
+    <string name="planet_venus">Venus</string>
+    <string name="planet_mars">Mars</string>
+    <string name="planet_jupiter">Jupiter</string>
+    <string name="planet_saturn">Saturn</string>
+    <string name="planet_uranus">Uranus</string>
+    <string name="planet_neptune">Neptun</string>
+
+    <!-- ============================================================ -->
+    <!-- Where dialog: the place the sky is charted from -->
+
+    <string name="where_title">Wo</string>
+    <!-- Labels above the two number fields -->
+    <string name="where_latitude">Breitengrad, Grad</string>
+    <string name="where_longitude">Längengrad, Grad</string>
+    <!-- The N/S and E/W buttons beside the two fields, read aloud by a screen reader -->
+    <string name="where_cd_north_south">Nördlich oder südlich des Äquators; tippen zum Ändern</string>
+    <string name="where_cd_east_west">Östlich oder westlich von Greenwich; tippen zum Ändern</string>
+    <string name="where_out_of_range">Der Breitengrad läuft von 0 bis 90, der Längengrad von 0 bis 180.</string>
+    <!-- Button: chart from the typed place -->
+    <string name="where_use_this">Dies verwenden</string>
+    <string name="where_ask_gps">Letzten bekannten Ort verwenden</string>
+    <string name="where_denied">Der Standort ist für Star Chart aus. Gib deinen Ort oben ein oder erlaube ihn in den Einstellungen der App.</string>
+    <string name="open_app_settings">App-Einstellungen öffnen</string>
+    <string name="where_no_fix">Das Telefon hat keine neue Standortbestimmung. Geh nach draußen und versuche es erneut oder stelle ihn von Hand ein — eine Karte ist nicht pingelig wegen einer Meile.</string>
+    <string name="where_cancel">Abbrechen</string>
+
+    <!-- ============================================================ -->
+    <!-- When dialog: the moment the sky is charted for -->
+
+    <string name="when_title">Wann</string>
+    <!-- Label above three fields: year, month and day, in that order -->
+    <string name="when_date">Jahr, Monat, Tag</string>
+    <!-- Label above two fields: hour and minute, in the phone's time zone -->
+    <string name="when_time">Stunde und Minute, nach der Uhr dieses Telefons</string>
+    <string name="when_am">AM</string>
+    <string name="when_pm">PM</string>
+    <string name="when_bad_date">Das ist kein Datum, das diese App zeichnen kann. Verwende einen Tag, den der Monat hat, in den Jahren 1979 bis 2050.</string>
+    <!-- Four small step buttons: back a day, back an hour, forward an hour, forward a day. Keep them short; the minus is U+2212 -->
+    <string name="when_step_back_day">− Tag</string>
+    <string name="when_step_back_hour">− Std.</string>
+    <string name="when_step_forward_hour">+ Std.</string>
+    <string name="when_step_forward_day">+ Tag</string>
+    <string name="when_chart_this_moment">Diesen Moment zeichnen</string>
+    <!-- Button: go back to following the clock -->
+    <string name="when_back_to_now">Zurück zu jetzt</string>
+    <string name="when_cancel">Abbrechen</string>
+
+    <!-- ============================================================ -->
+    <!-- Object dialog: what was tapped on the chart -->
+
+    <!-- Title when the tapped thing has no name -->
+    <string name="object_title_fallback">Objekt</string>
+    <!-- One line of facts. %1$s is the label below, %2$s its value -->
+    <string name="object_line">%1$s: %2$s</string>
+    <!-- A star's Bayer or Flamsteed designation, e.g. Alpha Lyrae -->
+    <string name="object_designation">Bezeichnung</string>
+    <!-- The star's number in a catalogue (noun) -->
+    <string name="object_catalogue">Katalog</string>
+    <!-- Astronomical brightness -->
+    <string name="object_magnitude">Helligkeit</string>
+    <!-- What sort of body it is (noun) -->
+    <string name="object_kind">Art</string>
+    <string name="object_kind_sun">Die Sonne</string>
+    <string name="object_kind_moon">Der Mond</string>
+    <string name="object_kind_planet">Planet</string>
+    <!-- The Moon's phase (noun) -->
+    <string name="object_phase">Phase</string>
+    <!-- %1$s is one of the phase names below, %2$d the percent lit -->
+    <string name="object_phase_value">%1$s, %2$d%% beleuchtet</string>
+    <!-- The Moon's phases, as an almanac names them. Lower case: they begin the line above -->
+    <string name="phase_new">Neumond</string>
+    <string name="phase_waxing_crescent">zunehmende Sichel</string>
+    <string name="phase_first_quarter">erstes Viertel</string>
+    <string name="phase_waxing_gibbous">zunehmender Mond</string>
+    <string name="phase_full">Vollmond</string>
+    <string name="phase_waning_gibbous">abnehmender Mond</string>
+    <string name="phase_last_quarter">letztes Viertel</string>
+    <string name="phase_waning_crescent">abnehmende Sichel</string>
+    <!-- Height above the horizon in degrees (astronomy, not height above the sea) -->
+    <string name="object_altitude">Höhe</string>
+    <string name="object_altitude_value">%1$.1f° über dem Horizont</string>
+    <!-- Compass bearing in degrees -->
+    <string name="object_azimuth">Azimut</string>
+    <string name="object_azimuth_value">%1$.1f° ab Norden</string>
+    <!-- Button (verb) -->
+    <string name="object_close">Schließen</string>
+
+    <!-- ============================================================ -->
+    <!-- Settings screen: what is drawn on the chart -->
+
+    <string name="settings_title">Einstellungen</string>
+    <!-- Top bar buttons, read aloud by a screen reader -->
+    <string name="settings_cd_close">Schließen</string>
+    <string name="settings_cd_about">Über</string>
+
+    <!-- The magnitude limit row. Its value: %1$.0f is the magnitude, 3 to 6, and %2$s one of the three short notes below, saying roughly what that limit shows -->
+    <string name="settings_faintest_star">Schwächster Stern</string>
+    <string name="settings_magnitude_value">%1$.0f · %2$s</string>
+    <string name="settings_magnitude_note_bright">helle</string>
+    <string name="settings_magnitude_note_town">ein Stadthimmel</string>
+    <string name="settings_magnitude_note_dark">ein dunkler Himmel</string>
+
+    <!-- How heavy the chart's lines and dots are drawn -->
+    <string name="settings_mark_weight">Strichstärke</string>
+    <!-- Its three values: the thickness of the lines and dots, thinnest first (not a font weight) -->
+    <string name="settings_mark_weight_fine">Fein</string>
+    <string name="settings_mark_weight_medium">Mittel</string>
+    <string name="settings_mark_weight_bold">Kräftig</string>
+
+    <!-- Layer toggles -->
+    <!-- The stick figures joining a constellation's stars -->
+    <string name="settings_constellation_figures">Sternbildfiguren</string>
+    <!-- Its value is Off or one of the three kinds of name below -->
+    <string name="settings_constellation_names">Namen der Sternbilder</string>
+    <!-- The three kinds of name. "English" is the English translation of the Latin, e.g. Great Bear; the names themselves come from the catalogue in English -->
+    <string name="settings_call_them_latin">Lateinisch</string>
+    <string name="settings_call_them_english">Englisch</string>
+    <!-- The three-letter IAU abbreviation, e.g. UMa -->
+    <string name="settings_call_them_abbreviation">Abkürzung</string>
+    <string name="settings_constellation_boundaries">Grenzen der Sternbilder</string>
+    <string name="settings_star_names">Sternnamen</string>
+    <!-- Its value is Off, or one of the two below: drawn with their names beside them, or without -->
+    <string name="settings_solar_system">Sonne, Mond und Planeten</string>
+    <string name="settings_solar_named">Benannt</string>
+    <string name="settings_solar_unnamed">Unbenannt</string>
+    <string name="settings_ecliptic">Ekliptik</string>
+    <string name="settings_equator">Himmelsäquator</string>
+    <string name="settings_grid">Deklinationsraster</string>
+    <string name="settings_altitude_circles">Höhenkreise</string>
+    <!-- Whether the app turns to landscape when the phone is turned on its side -->
+    <string name="settings_turn">Mit dem Telefon zur Seite drehen</string>
+    <!-- A toggle row's value: the layer is shown / hidden -->
+    <string name="settings_on">Ein</string>
+    <string name="settings_off">Aus</string>
+
+    <!-- ============================================================ -->
+    <!-- About dialog. Keep the names of the app, people, projects, catalogues and licences as they are -->
+
+    <!-- Heading. %1$s is the version number, e.g. 0.1.0 -->
+    <string name="about_title">Star Chart %1$s</string>
+    <string name="about_what">Der Himmel über dir, wie ihn ein gedruckter Sternatlas zeichnet, schwarz auf weiß: neuntausend Sterne, die Sternbilder und Planeten, zu jedem Zeitpunkt und an jedem Ort. Halte das Telefon hoch und drücke „Richten“ für den Himmel, zu dem es zeigt. Der Dunkelmodus dreht es um, weiß auf schwarz.</string>
+    <string name="about_catalogue">Sterne aus dem Yale Bright Star Catalog. Jede Position wird auf dem Telefon berechnet; die äußeren Planeten stammen aus JPL-Horizons-Tabellen für 1979 bis 2050.</string>
+    <!-- Heading above the privacy paragraph -->
+    <string name="about_privacy_heading">Datenschutz</string>
+    <!-- "Use last known place" and "Point" are the names of buttons in the app; keep them the same as there -->
+    <string name="about_privacy_body">Alles, was du in diese App eingibst, bleibt auf diesem Telefon. Sie hat keinen Internetzugriff, daher wird nichts irgendwohin gesendet und nichts über dich gesammelt. Sie fragt nur dann nach deinem groben Standort, wenn du „Letzten bekannten Ort verwenden“ drückst. Kompass und Bewegungssensoren werden auf dem Telefon nur gelesen, solange „Richten“ an ist. Es gibt keine Werbung, keine Analyse und kein Tracking. „Füttere die Lamas“ in Über öffnet eine Spendenseite (square.link) in deinem Browser, nur wenn du sie antippst. Die App sendet dorthin nichts; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <!-- Heading above the terms paragraph -->
+    <string name="about_terms_heading">Bedingungen</string>
+    <string name="about_terms_body">Diese App ist freie Software unter der GNU General Public License v3 oder später. Sie kommt ohne Gewährleistung: Nutze sie auf eigenes Risiko. Eine Spende über „Füttere die Lamas“ ist freiwillig und schaltet nichts frei: Die App ist mit und ohne dieselbe.</string>
+    <string name="about_after">Nach AndroidPlanisphere von Timo Engel, dessen Astronomie unverändert darunter läuft.</string>
+    <string name="about_icons">Symbole von Material Symbols, Apache 2.0</string>
+    <!-- The donation link label, beside a drawing of a llama. A fixed phrase: a verb and an object, so the reader knows what pressing it does -->
+    <string name="about_feed_the_llamas">Füttere die Lamas</string>
+    <!-- Toast when the donation link cannot be opened -->
+    <!-- Button that closes the About dialog -->
+    <string name="about_close">Schließen</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_licence">Star Chart ist freie Software: GPL-3.0-or-later, Copyright wander wildwood. Was es verwendet, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="about_no_browser_address">Kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreibe an %1$s</string>
+    <string name="about_no_mail_app">Keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood gemacht, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Daher ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, solange du es nicht selbst irgendwohin sendest, und nichts erreicht den Entwickler.</string>
+    <string name="privacy_contact_title">So erreichst du uns</string>
+    <string name="privacy_contact">Schreibe an email@wanderthe.dev, zu deinen Daten oder allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du Auskunft über die zu dir gespeicherten Daten verlangen, ihre Berichtigung oder Löschung, die Einschränkung der Verarbeitung oder Widerspruch dagegen, eine Kopie mitnehmen, eine Einwilligung widerrufen und dich bei einer Datenschutzbehörde beschweren. Da die App nur auf deinem Telefon speichert, kannst du das meiste selbst tun: Gib im Dialog „Wo“ einen anderen Ort ein, lösche die App-Daten in Androids Einstellungen oder deinstalliere die App.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und für deinen eigenen Gebrauch.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in Androids Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App seinem Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+</resources>
